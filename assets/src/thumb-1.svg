@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="248" height="160" viewBox="0 0 248 160">
-  <rect width="248" height="160" fill="#E3F2EF"/>
-  <circle cx="190" cy="40" r="70" fill="#0F766E" opacity="0.9"/>
-  <circle cx="60" cy="150" r="60" fill="#5EEAD4" opacity="0.7"/>
-  <rect x="28" y="30" width="90" height="56" rx="8" fill="#FFFFFF"/>
-  <rect x="40" y="44" width="50" height="7" rx="3.5" fill="#13201E"/>
-  <rect x="40" y="60" width="64" height="5" rx="2.5" fill="#9DB3AE"/>
-  <rect x="40" y="70" width="40" height="5" rx="2.5" fill="#9DB3AE"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="160" viewBox="0 0 248 160"><rect width="248" height="160" fill="#E3F2EF"/><circle cx="190" cy="40" r="70" fill="#0F766E" opacity=".9"/><circle cx="60" cy="150" r="60" fill="#5EEAD4" opacity=".7"/><rect width="90" height="56" x="28" y="30" fill="#FFF" rx="8"/><rect width="50" height="7" x="40" y="44" fill="#13201E" rx="3.5"/><rect width="64" height="5" x="40" y="60" fill="#9DB3AE" rx="2.5"/><rect width="40" height="5" x="40" y="70" fill="#9DB3AE" rx="2.5"/></svg>
