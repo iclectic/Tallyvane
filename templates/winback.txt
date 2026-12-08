@@ -1,0 +1,41 @@
+It's been a while, {{first_name}}
+
+You last logged in to Tallyvane on {{last_login_date}}. A few things
+have changed since then, and some of them might fix whatever made it
+less useful to you.
+
+If you've moved on, that's fine too. There's a link at the bottom of
+this email to stop these.
+
+
+What's new since you were here
+------------------------------
+
+- A note on every dashboard. Each dashboard now opens with a few lines
+  on what changed that week, so you don't have to work it out from the
+  charts.
+
+- Quieter alerts. Alerts now only fire when a number breaks from its
+  usual pattern, not every time it moves.
+
+- Big dashboards open faster. We rebuilt how large dashboards load, so
+  the ones that used to keep you waiting don't any more.
+
+Open your workspace: {{cta_url}}
+
+
+If Tallyvane stopped being useful for a reason we could fix, I'd like to
+hear it. Reply to this email and it comes straight to me.
+
+{{sender_name}}
+{{sender_title}}, Tallyvane
+
+----------------------------------------
+
+You're getting this because you have a Tallyvane account.
+
+{{company_name}} · {{company_address}}
+
+Unsubscribe: {{unsubscribe_url}}
+Email preferences: {{preferences_url}}
+View in browser: {{view_in_browser_url}}

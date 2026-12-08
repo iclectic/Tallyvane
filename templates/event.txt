@@ -1,0 +1,42 @@
+YOU'RE INVITED
+
+Tallyvane Live: dashboards people actually read
+===============================================
+
+Three teams will talk about how they got their colleagues looking at the
+numbers again. Each talk is fifteen minutes. Afterwards there's food,
+drinks and time to talk to the people who build Tallyvane.
+
+When:    {{event_date}}, {{event_time}}
+Where:   {{venue_name}}, {{venue_address}}
+Format:  Three short talks, then food and drinks
+
+Save your place: {{rsvp_url}}
+Already registered? Add it to your calendar: {{calendar_url}}
+
+
+The evening
+-----------
+
+18:00  Doors open, with food and drinks
+18:45  How we got 200 people reading one dashboard
+       {{speaker_1}}
+19:05  Alerts nobody mutes
+       {{speaker_2}}
+19:25  Retiring forty dashboards in a month
+       {{speaker_3}}
+19:45  Questions, then drinks until late
+
+
+Can't make it on the night? Register anyway. Everyone who signs up gets
+the recording the week after.
+
+----------------------------------------
+
+You're getting this because you asked to hear about Tallyvane events.
+
+{{company_name}} · {{company_address}}
+
+Unsubscribe: {{unsubscribe_url}}
+Email preferences: {{preferences_url}}
+View in browser: {{view_in_browser_url}}

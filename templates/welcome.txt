@@ -1,0 +1,44 @@
+Welcome to Tallyvane, {{first_name}}
+====================================
+
+Thanks for signing up. Most people have their first dashboard working
+within five minutes or so, which makes the button below a good place to
+start.
+
+Create your first dashboard ({{cta_url}})
+
+Three steps to get going
+------------------------
+
+1. Connect your data
+
+A spreadsheet, a database or an app you already use. We keep it in sync
+from then on.
+
+2. Pick a starter board
+
+There are templates for sales, product and support. Change whatever you
+like.
+
+3. Invite your team
+
+Dashboards get more useful once the people closest to the numbers can
+comment on them.
+
+Stuck? Reply to this email.
+
+Your reply goes straight to our support team. If you’d rather look it up
+yourself, try the help centre ({{help_url}}).
+
+Speak soon,
+
+{{sender_name}}
+{{sender_title}}, Tallyvane
+
+You’re getting this because you’ve just created a Tallyvane account.
+
+{{company_name}} · {{company_address}}
+
+Unsubscribe: {{unsubscribe_url}}
+Email preferences: {{preferences_url}}
+View in browser: {{view_in_browser_url}}

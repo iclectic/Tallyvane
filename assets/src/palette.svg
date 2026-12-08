@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="552" viewBox="0 0 880 552">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="24" y="34" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1A1D29">inbox-ready palettes</text>
+<text x="186" y="50" text-anchor="middle" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#5B6170">canvas</text>
+<text x="276" y="50" text-anchor="middle" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#5B6170">surface</text>
+<text x="366" y="50" text-anchor="middle" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#5B6170">ink</text>
+<text x="456" y="50" text-anchor="middle" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#5B6170">muted</text>
+<text x="546" y="50" text-anchor="middle" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#5B6170">primary</text>
+<text x="636" y="50" text-anchor="middle" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#5B6170">link</text>
+<text x="726" y="50" text-anchor="middle" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#5B6170">tint</text>
+<text x="816" y="50" text-anchor="middle" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#5B6170">border</text>
+<text x="24" y="94" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1A1D29">Indigo</text>
+<text x="24" y="112" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#5B6170">default</text>
+<rect x="150" y="64" width="72" height="52" rx="8" fill="#F4F5F7" stroke="#D4D7E0"/>
+<text x="186" y="134" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#F4F5F7</text>
+<rect x="240" y="64" width="72" height="52" rx="8" fill="#FFFFFF" stroke="#D4D7E0"/>
+<text x="276" y="134" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#FFFFFF</text>
+<rect x="330" y="64" width="72" height="52" rx="8" fill="#1A1D29" stroke="#D4D7E0"/>
+<text x="366" y="134" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#1A1D29</text>
+<rect x="420" y="64" width="72" height="52" rx="8" fill="#5B6170" stroke="#D4D7E0"/>
+<text x="456" y="134" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#5B6170</text>
+<rect x="510" y="64" width="72" height="52" rx="8" fill="#4F46E5" stroke="#D4D7E0"/>
+<text x="546" y="134" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#4F46E5</text>
+<rect x="600" y="64" width="72" height="52" rx="8" fill="#4338CA" stroke="#D4D7E0"/>
+<text x="636" y="134" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#4338CA</text>
+<rect x="690" y="64" width="72" height="52" rx="8" fill="#EEF0FF" stroke="#D4D7E0"/>
+<text x="726" y="134" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#EEF0FF</text>
+<rect x="780" y="64" width="72" height="52" rx="8" fill="#E4E6EB" stroke="#D4D7E0"/>
+<text x="816" y="134" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#E4E6EB</text>
+<text x="24" y="190" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1A1D29">Evergreen</text>
+<rect x="150" y="160" width="72" height="52" rx="8" fill="#F2F6F5" stroke="#D4D7E0"/>
+<text x="186" y="230" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#F2F6F5</text>
+<rect x="240" y="160" width="72" height="52" rx="8" fill="#FFFFFF" stroke="#D4D7E0"/>
+<text x="276" y="230" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#FFFFFF</text>
+<rect x="330" y="160" width="72" height="52" rx="8" fill="#13201E" stroke="#D4D7E0"/>
+<text x="366" y="230" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#13201E</text>
+<rect x="420" y="160" width="72" height="52" rx="8" fill="#4F5F5C" stroke="#D4D7E0"/>
+<text x="456" y="230" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#4F5F5C</text>
+<rect x="510" y="160" width="72" height="52" rx="8" fill="#0F766E" stroke="#D4D7E0"/>
+<text x="546" y="230" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#0F766E</text>
+<rect x="600" y="160" width="72" height="52" rx="8" fill="#0F766E" stroke="#D4D7E0"/>
+<text x="636" y="230" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#0F766E</text>
+<rect x="690" y="160" width="72" height="52" rx="8" fill="#E3F2EF" stroke="#D4D7E0"/>
+<text x="726" y="230" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#E3F2EF</text>
+<rect x="780" y="160" width="72" height="52" rx="8" fill="#DCE7E4" stroke="#D4D7E0"/>
+<text x="816" y="230" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#DCE7E4</text>
+<text x="24" y="286" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1A1D29">Ember</text>
+<rect x="150" y="256" width="72" height="52" rx="8" fill="#FBF6F2" stroke="#D4D7E0"/>
+<text x="186" y="326" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#FBF6F2</text>
+<rect x="240" y="256" width="72" height="52" rx="8" fill="#FFFFFF" stroke="#D4D7E0"/>
+<text x="276" y="326" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#FFFFFF</text>
+<rect x="330" y="256" width="72" height="52" rx="8" fill="#231A16" stroke="#D4D7E0"/>
+<text x="366" y="326" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#231A16</text>
+<rect x="420" y="256" width="72" height="52" rx="8" fill="#665A54" stroke="#D4D7E0"/>
+<text x="456" y="326" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#665A54</text>
+<rect x="510" y="256" width="72" height="52" rx="8" fill="#C2410C" stroke="#D4D7E0"/>
+<text x="546" y="326" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#C2410C</text>
+<rect x="600" y="256" width="72" height="52" rx="8" fill="#B23B0B" stroke="#D4D7E0"/>
+<text x="636" y="326" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#B23B0B</text>
+<rect x="690" y="256" width="72" height="52" rx="8" fill="#FDEBDD" stroke="#D4D7E0"/>
+<text x="726" y="326" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#FDEBDD</text>
+<rect x="780" y="256" width="72" height="52" rx="8" fill="#F0E2D8" stroke="#D4D7E0"/>
+<text x="816" y="326" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#F0E2D8</text>
+<text x="24" y="382" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1A1D29">Graphite</text>
+<rect x="150" y="352" width="72" height="52" rx="8" fill="#F4F4F5" stroke="#D4D7E0"/>
+<text x="186" y="422" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#F4F4F5</text>
+<rect x="240" y="352" width="72" height="52" rx="8" fill="#FFFFFF" stroke="#D4D7E0"/>
+<text x="276" y="422" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#FFFFFF</text>
+<rect x="330" y="352" width="72" height="52" rx="8" fill="#18181B" stroke="#D4D7E0"/>
+<text x="366" y="422" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#18181B</text>
+<rect x="420" y="352" width="72" height="52" rx="8" fill="#57575F" stroke="#D4D7E0"/>
+<text x="456" y="422" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#57575F</text>
+<rect x="510" y="352" width="72" height="52" rx="8" fill="#18181B" stroke="#D4D7E0"/>
+<text x="546" y="422" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#18181B</text>
+<rect x="600" y="352" width="72" height="52" rx="8" fill="#18181B" stroke="#D4D7E0"/>
+<text x="636" y="422" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#18181B</text>
+<rect x="690" y="352" width="72" height="52" rx="8" fill="#EDEDEF" stroke="#D4D7E0"/>
+<text x="726" y="422" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#EDEDEF</text>
+<rect x="780" y="352" width="72" height="52" rx="8" fill="#E4E4E7" stroke="#D4D7E0"/>
+<text x="816" y="422" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#E4E4E7</text>
+<text x="24" y="478" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1A1D29">Dark</text>
+<text x="24" y="496" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#5B6170">all palettes</text>
+<rect x="150" y="448" width="72" height="52" rx="8" fill="#0F1115" stroke="#D4D7E0"/>
+<text x="186" y="518" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#0F1115</text>
+<rect x="240" y="448" width="72" height="52" rx="8" fill="#1A1D24" stroke="#D4D7E0"/>
+<text x="276" y="518" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#1A1D24</text>
+<rect x="330" y="448" width="72" height="52" rx="8" fill="#E8EAF0" stroke="#D4D7E0"/>
+<text x="366" y="518" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#E8EAF0</text>
+<rect x="420" y="448" width="72" height="52" rx="8" fill="#A3A9B8" stroke="#D4D7E0"/>
+<text x="456" y="518" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#A3A9B8</text>
+<rect x="510" y="448" width="72" height="52" rx="8" fill="#4F46E5" stroke="#D4D7E0"/>
+<text x="546" y="518" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#4F46E5</text>
+<rect x="600" y="448" width="72" height="52" rx="8" fill="#A5B4FC" stroke="#D4D7E0"/>
+<text x="636" y="518" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#A5B4FC</text>
+<rect x="690" y="448" width="72" height="52" rx="8" fill="#232734" stroke="#D4D7E0"/>
+<text x="726" y="518" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#232734</text>
+<rect x="780" y="448" width="72" height="52" rx="8" fill="#2A2E38" stroke="#D4D7E0"/>
+<text x="816" y="518" text-anchor="middle" font-family="SFMono-Regular, Menlo, monospace" font-size="11" fill="#1A1D29">#2A2E38</text>
+</svg>

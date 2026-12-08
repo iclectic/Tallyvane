@@ -1,0 +1,56 @@
+Your Tallyvane week · {{date_range}}
+
+What changed this week
+======================
+
+A summary of activity in {{workspace_name}}. The numbers come straight
+from your workspace.
+
+- Dashboards viewed: {{stat_1}}
+- Alerts triggered: {{stat_2}}
+- New comments: {{stat_3}}
+
+----------------------------------------
+[REVENUE] Weekly revenue reached its highest point this quarter ({{item_1_url}})
+
+Revenue overview · updated Monday
+
+Up on the week before, mostly from annual plans. Worth a look before
+Thursday’s review.
+
+----------------------------------------
+[ALERT] Checkout conversion dropped below its usual range ({{item_2_url}})
+
+Funnel health · triggered Wednesday
+
+It dipped on Tuesday evening and had recovered by Thursday. Tallyvane
+posted about it in #growth.
+
+----------------------------------------
+[COMMENT] Three new comments on Q3 Planning ({{item_3_url}})
+
+Q3 Planning · from your team
+
+The team is talking about the hiring forecast. You were mentioned once.
+
+----------------------------------------
+[SHARED] A colleague shared “Support SLA” with you ({{item_4_url}})
+
+Support SLA · shared Thursday
+
+You can now edit it. The board tracks first response time for each
+queue.
+
+See all activity in Tallyvane ({{activity_url}})
+
+This digest arrives every Monday.
+Change how often: {{preferences_url}}
+
+You’re getting this digest because it’s switched on for your Tallyvane
+account.
+
+{{company_name}} · {{company_address}}
+
+Unsubscribe: {{unsubscribe_url}}
+Email preferences: {{preferences_url}}
+View in browser: {{view_in_browser_url}}

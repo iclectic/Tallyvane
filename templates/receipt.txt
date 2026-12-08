@@ -1,0 +1,38 @@
+Thanks, your payment went through
+
+This is your receipt for your Tallyvane subscription. You don't need to
+do anything else.
+
+Receipt:    {{order_number}}
+Date:       {{order_date}}
+Paid with:  {{payment_method}}
+
+----------------------------------------
+Team plan, billed yearly           {{item_1_amount}}
+  {{billing_period}}
+Extra seats                        {{item_2_amount}}
+  Quantity: {{extra_seats}}
+----------------------------------------
+Subtotal                           {{subtotal}}
+VAT ({{tax_rate}})                 {{tax_amount}}
+TOTAL PAID                         {{total}}
+----------------------------------------
+
+Billed to:
+{{billing_name}}
+{{billing_address}}
+
+Download the invoice: {{invoice_url}}
+
+Questions about this payment? Reply to this email and our billing team
+will get back to you, or go to your billing page: {{billing_url}}
+
+----------------------------------------
+
+You're getting this receipt because a payment was made on your
+Tallyvane account.
+
+{{company_name}} · {{company_address}}
+
+Manage billing: {{billing_url}}
+View in browser: {{view_in_browser_url}}

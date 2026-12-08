@@ -1,0 +1,32 @@
+ONE QUESTION
+
+How useful is your weekly digest?
+
+We're deciding what to change in the digest next year. Pick a number
+below. That's the whole survey.
+
+1 (not useful):  {{rating_url}}?score=1
+2:               {{rating_url}}?score=2
+3:               {{rating_url}}?score=3
+4:               {{rating_url}}?score=4
+5 (very useful): {{rating_url}}?score=5
+
+Opening a link records your answer. On the next page you can add a
+comment if you want to, but you don't have to.
+
+
+Why we're asking
+
+We'd rather send you a shorter digest you read than a longer one you
+skip. Someone on the team reads every answer.
+
+----------------------------------------
+
+You're getting this because the weekly digest is switched on for your
+Tallyvane account.
+
+{{company_name}} · {{company_address}}
+
+Unsubscribe: {{unsubscribe_url}}
+Email preferences: {{preferences_url}}
+View in browser: {{view_in_browser_url}}

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build output from scripts/build.py
+dist/
+out/
+emails/
+
+# Screenshot previews (scripts/dev/render.py)
+.preview-*.html
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

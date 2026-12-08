@@ -1,0 +1,49 @@
+POTTLEWICK · NEW: LEAF SCAN
+
+Find out what’s wrong with a plant from one photo
+=================================================
+
+Point your camera at a plant that’s struggling. Within a few seconds
+Leaf Scan tells you what it thinks the problem is, then gives you a care
+plan to follow.
+
+Try Leaf Scan (https://pottlewick.example/app/leaf-scan)
+
+What it does
+------------
+
+Spots the problem
+
+It recognises more than 300 common problems, including pests, too much
+or too little water, poor light and missing nutrients.
+
+Tells you what to do next
+
+Each result comes with a care plan written for that plant, one step at a
+time.
+
+Reminds you to follow it
+
+Leaf Scan sets the reminders for you, so you don’t have to remember when
+to check again.
+
+Leaf Scan is free for everyone until 31 December. Update the Pottlewick
+app, open any plant and tap the camera.
+
+How Leaf Scan works (https://pottlewick.example/blog/leaf-scan)
+
+Got a plant that’s looking sorry for itself?
+--------------------------------------------
+
+One photo is enough to find out why.
+
+Try Leaf Scan (https://pottlewick.example/app/leaf-scan)
+
+You’re getting this because you use Pottlewick and said yes to product
+news.
+
+Pottlewick Ltd · {{company_address}}
+
+Unsubscribe: *|UNSUB|*
+Email preferences: *|UPDATE_PROFILE|*
+View in browser: *|ARCHIVE|*

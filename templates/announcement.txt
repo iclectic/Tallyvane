@@ -1,0 +1,51 @@
+NEW IN TALLYVANE
+
+Every dashboard now comes with a note
+=====================================
+
+Tallyvane reads each chart in your workspace and writes a few lines on
+what moved since last week. You’ll find the note at the top of every
+dashboard.
+
+See your notes ({{cta_url}})
+
+What’s included
+---------------
+
+A note on every dashboard
+
+A few sentences on what moved this week, and by how much.
+
+Alerts when a number looks odd
+
+If a metric breaks from its usual pattern, you hear about it that day.
+
+Share a chart with its note
+
+Send it to a channel or a colleague and the note goes with it.
+
+Nothing new to connect
+
+Notes work on the data sources you’ve already set up.
+
+Notes are reaching every workspace over the course of this week. If
+you’re an admin and don’t want to wait, you can switch them on under
+Settings, then Labs.
+
+Read the release notes ({{changelog_url}})
+
+Open a dashboard and have a look.
+---------------------------------
+
+Your first note is already waiting at the top.
+
+Open Tallyvane ({{cta_url}})
+
+You’re getting this because you have a Tallyvane account and said yes to
+product news.
+
+{{company_name}} · {{company_address}}
+
+Unsubscribe: {{unsubscribe_url}}
+Email preferences: {{preferences_url}}
+View in browser: {{view_in_browser_url}}

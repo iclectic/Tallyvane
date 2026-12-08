@@ -1,0 +1,59 @@
+THE TALLYVANE LETTER · Issue 24 · {{issue_date}}
+
+The quiet signs a customer is about to leave
+============================================
+
+Most teams watch logins. By the time those fall, the customer has
+usually made up their mind. The earlier signs are smaller. Fewer people
+use each account, reports go unopened, and the support tickets stop
+coming in.
+
+We looked at what those signs look like in real accounts, and how to
+build a view that spots them. It takes about ten minutes to set up.
+
+Read the full piece ({{story_1_url}})
+
+Also in this issue
+------------------
+
+How three teams run their weekly review
+
+Thirty minutes, one dashboard, and a rule about who speaks first.
+
+Read it ({{story_2_url}})
+
+Alerts people don’t mute
+
+Send fewer of them and make each one worth reading. Here’s the checklist
+we use.
+
+Read it ({{story_3_url}})
+
+“We stopped arguing about whose numbers were right. Now we argue about
+what to do next, which is the argument we wanted to be having.”
+
+{{quote_attribution}}
+
+Quick links
+-----------
+
+- Everything we shipped this month ({{changelog_url}})
+- Office hours: bring a dashboard that’s bothering you ({{event_url}})
+- Twelve new starter boards ({{templates_url}})
+
+Know someone who’d like this? Forward it on, or send them the sign-up
+link.
+
+Share the Letter ({{share_url}})
+
+Blog: {{blog_url}}
+LinkedIn: {{linkedin_url}}
+Community: {{community_url}}
+
+You’re getting the Tallyvane Letter because you signed up for it.
+
+{{company_name}} · {{company_address}}
+
+Unsubscribe: {{unsubscribe_url}}
+Email preferences: {{preferences_url}}
+View in browser: {{view_in_browser_url}}
