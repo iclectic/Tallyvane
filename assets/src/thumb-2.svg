@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="248" height="160" viewBox="0 0 248 160">
-  <rect width="248" height="160" fill="#FDEBDD"/>
-  <path d="M0 120 C 60 80, 120 150, 248 90 L248 160 L0 160 Z" fill="#FDBA74"/>
-  <path d="M0 140 C 80 110, 150 170, 248 120 L248 160 L0 160 Z" fill="#C2410C" opacity="0.85"/>
-  <circle cx="180" cy="50" r="24" fill="#F97316"/>
-  <circle cx="180" cy="50" r="36" fill="none" stroke="#F97316" stroke-opacity="0.35" stroke-width="3"/>
-  <rect x="26" y="32" width="70" height="8" rx="4" fill="#231A16" opacity="0.85"/>
-  <rect x="26" y="48" width="46" height="6" rx="3" fill="#231A16" opacity="0.35"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="160" viewBox="0 0 248 160"><rect width="248" height="160" fill="#FDEBDD"/><path fill="#FDBA74" d="M0 120 C 60 80, 120 150, 248 90 L248 160 L0 160 Z"/><path fill="#C2410C" d="M0 140 C 80 110, 150 170, 248 120 L248 160 L0 160 Z" opacity=".85"/><circle cx="180" cy="50" r="24" fill="#F97316"/><circle cx="180" cy="50" r="36" fill="none" stroke="#F97316" stroke-opacity=".35" stroke-width="3"/><rect width="70" height="8" x="26" y="32" fill="#231A16" opacity=".85" rx="4"/><rect width="46" height="6" x="26" y="48" fill="#231A16" opacity=".35" rx="3"/></svg>
